@@ -1,15 +1,16 @@
 # Escolha o jogo
 
-Site estático com três jogos em HTML5, CSS e JavaScript (Canvas 2D), pronto para hospedar no GitHub Pages.
+Site estático com quatro jogos em HTML5, CSS e JavaScript (Canvas 2D), pronto para hospedar no GitHub Pages.
 
 ## Estrutura
 
-- `index.html` — página principal com o menu dos três jogos
+- `index.html` — página principal com o menu e os quatro jogos embutidos (arquivo único, funciona offline)
 - `assets/jogo-orcs.html` — Defenda o Castelo! (arqueiros contra orcs)
 - `assets/jogo-polvora.html` — Defesa do Castelo — Pólvora e Fogo (mosqueteiros)
 - `assets/jogo-ebano.html` — Corrida do Esquadrão (estilo Ébano)
+- `assets/jogo-corrida.html` — Corrida nas Alturas (carrinho em pista suspensa)
 
-O CSS e o JavaScript de cada jogo estão dentro do próprio arquivo HTML, e as imagens dos sprites/cenários estão embutidas nos arquivos. Não precisa de servidor, banco de dados nem instalação. A única referência externa são as fontes do Google Fonts; sem internet, o navegador usa fontes substitutas.
+O CSS e o JavaScript de cada jogo estão dentro do próprio arquivo HTML, e as imagens dos sprites/cenários estão embutidas nos arquivos. Não precisa de servidor, banco de dados nem instalação. O `index.html` não busca nenhum arquivo externo: é só copiar e abrir no navegador, mesmo sem internet.
 
 ## Publicar no GitHub Pages
 
